@@ -1,0 +1,11 @@
+<!-- 部署前把 your-domain.com 替换成你的实际域名。
+     然后把这段 <url> 节点合并进你主站的 sitemap.xml（放在 <urlset> 内），
+     到搜索引擎站长平台提交 sitemap：
+     · Google Search Console: https://search.google.com/search-console
+     · 百度搜索资源平台: https://ziyuan.baidu.com -->
+<url>
+  <loc>https://your-domain.com/tool/</loc>
+  <lastmod>2026-12-11</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+</url>
